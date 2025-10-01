@@ -28,7 +28,7 @@ The project requires the following Python packages:
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/sonsaleaniket/sentiment-analysis.git
 cd sentiment_analysis
 ```
 
